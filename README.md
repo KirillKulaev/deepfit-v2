@@ -1,6 +1,6 @@
-# A Foundation Model for K- and L-Edge X-ray Absorption Spectroscopy Fine-Tuned on Experimental Database
+# Foundational Model of X-ray Absorption Spectroscopy
 
-DeepFit-V2 predicts XAFS spectra from atomic structure.
+DeepFit predicts XAFS spectra from atomic structure.
 
 - **DeepFit-XANES**: Neural networks for K, L1, L2 and L3 edges. Pretrained on simulated spectra and fine-tuned on experimental spectra.
 - **DeepFit-EXAFS**: Path readout for undamped single- and multiple-scattering chi up to k = 20 1/Angstrom. MLIP gives path mean-square relative displacements. Molecules use MACE-Polar-medium; periodic solids use MACE-MatPES. Each path is damped by exp(-2 k^2 sigma_p^2) before summation.
