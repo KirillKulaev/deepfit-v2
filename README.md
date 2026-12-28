@@ -2,10 +2,8 @@
 
 DeepFit-V2 predicts XAFS spectra from atomic structure.
 
-- **DeepFit-XANES**: equivariant network for K, L1, L2 and L3 edges. Dual heads predict the background correction and the fine structure chi. Pretrained on simulated spectra and fine-tuned on experimental spectra.
-- **DeepFit-EXAFS**: MACE path readout for undamped single- and multiple-scattering chi up to k = 20 1/Angstrom.
-- **Debye-Waller**: a MACE Hessian gives path mean-square relative displacements. Molecules use MACE-Polar-medium; periodic solids use MACE-MatPES. Each path is damped by exp(-2 k^2 sigma_p^2) before summation.
-- **Stitch**: the XANES spectrum and the damped path chi are joined near k = 6 1/Angstrom.
+- **DeepFit-XANES**: Neural networks for K, L1, L2 and L3 edges. Pretrained on simulated spectra and fine-tuned on experimental spectra.
+- **DeepFit-EXAFS**: Path readout for undamped single- and multiple-scattering chi up to k = 20 1/Angstrom. MLIP gives path mean-square relative displacements. Molecules use MACE-Polar-medium; periodic solids use MACE-MatPES. Each path is damped by exp(-2 k^2 sigma_p^2) before summation.
 
 ## Install
 
