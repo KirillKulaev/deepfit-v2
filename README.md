@@ -16,8 +16,6 @@ python -m pip install -r requirements.txt
 python -m pip install -e .
 ```
 
-Python 3.10 or newer. A GPU is optional. `torch` is pinned below 2.16 because `mace-torch` depends on `e3nn` 0.4.4, which calls `torch.jit.script`. The stitch example computes a MACE-Polar Hessian, which needs `graph_longrange`. The first Hessian run downloads the Polar checkpoint.
-
 ## Examples
 
 ```bash
