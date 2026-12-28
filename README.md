@@ -1,4 +1,4 @@
-# DeepFit-V2: A Foundation Model for K- and L-Edge X-ray Absorption Spectroscopy Fine-Tuned on Experimental Database
+# A Foundation Model for K- and L-Edge X-ray Absorption Spectroscopy Fine-Tuned on Experimental Database
 
 DeepFit-V2 predicts XAFS spectra from atomic structure.
 
