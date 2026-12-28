@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+torch>=2.1,<2.16
+e3nn>=0.4.4
+ase>=3.22
+matplotlib>=3.7
+mace-torch>=0.3.16
+graph_longrange>=0.4.4,<0.5
