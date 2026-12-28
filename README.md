@@ -58,7 +58,7 @@ Training HDF5 files are listed in `data/README.md`. They are too large for GitHu
 
 If you use DeepFit-V2, please cite the paper:
 
-> DeepFit-V2: A Foundation Model for K- and L-Edge X-ray Absorption Spectroscopy Fine-Tuned on Experimental Database
+TODO
 
 ## License
 
