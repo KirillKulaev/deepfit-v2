@@ -25,8 +25,6 @@ python -m pip install jupyter nbclient ipykernel
 jupyter notebook examples/
 ```
 
-The notebooks already contain saved outputs and figures.
-
 | Notebook | What it does |
 | --- | --- |
 | `examples/spectra_prediction.ipynb` | Fe(terpy) ground and high-spin geometries vs experimental Fe K-edge spectra |
