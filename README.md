@@ -42,7 +42,7 @@ print(pred["e"].shape, pred["mu_flat"].shape)
 
 ## Data
 
-Training HDF5 files are listed in `data/README.md`. They are too large for GitHub and will be provided on Zenodo.
+Training HDF5 files are listed in `data/README.md` provided on Zenodo TODO.
 
 ## Citation
 
