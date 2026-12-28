@@ -27,9 +27,9 @@ jupyter notebook examples/
 
 | Notebook | What it does |
 | --- | --- |
-| `examples/spectra_prediction.ipynb` | Fe(terpy) ground and high-spin geometries vs experimental Fe K-edge spectra |
-| `examples/exafs_stitch.ipynb` | Path EXAFS of Fe(terpy), with Hessian Debye-Waller damping, stitched onto the XANES prediction and compared with experiment |
-| `examples/structure_ranking.ipynb` | Rank the Co-B632 scXRD geometry and Architector alternatives against the experimental Co K-edge spectrum in mu(E) and chi k^2 after the EXAFS stitch |
+| `examples/spectra_prediction.ipynb` | Calculate Fe(terpy) ground and high-spin geometries vs experimental Fe K-edge spectra |
+| `examples/exafs_stitch.ipynb` | Calculate  EXAFS of Fe(terpy), with Hessian Debye-Waller damping and compared with experiment |
+| `examples/structure_ranking.ipynb` | Rank the Co-B632 scXRD geometry against alternative geometries with experimental Co K-edge spectrum in mu(E) and chi k^  |
 
 ## Quick start
 
