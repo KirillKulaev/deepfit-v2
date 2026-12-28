@@ -1,4 +1,4 @@
-# Foundational Model of X-ray Absorption Spectroscopy
+# Foundation Model for X-ray Absorption Spectroscopy
 
 ![Co-B632 ranking](examples/figure.png)
 
