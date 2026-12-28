@@ -1,11 +1,11 @@
-# DeepFit-V2: A Foundation Model for K- and L-Edge X-ray Absorption Spectroscopy Fine-Tuned on Experimental Database
+# Foundational Model of X-ray Absorption Spectroscopy
 
-DeepFit-V2 predicts XAFS spectra from atomic structure.
+![Co-B632 ranking](examples/figure.png)
 
-- **DeepFit-XANES**: equivariant network for K, L1, L2 and L3 edges. Dual heads predict the background correction and the fine structure chi. Pretrained on simulated spectra and fine-tuned on experimental spectra.
-- **DeepFit-EXAFS**: MACE path readout for undamped single- and multiple-scattering chi up to k = 20 1/Angstrom.
-- **Debye-Waller**: a MACE Hessian gives path mean-square relative displacements. Molecules use MACE-Polar-medium; periodic solids use MACE-MatPES. Each path is damped by exp(-2 k^2 sigma_p^2) before summation.
-- **Stitch**: the XANES spectrum and the damped path chi are joined near k = 6 1/Angstrom.
+DeepFit predicts XAFS spectra from atomic structure.
+
+- **DeepFit-XANES**: Neural networks for K, L1, L2 and L3 edges. Pretrained on simulated spectra and fine-tuned on experimental spectra.
+- **DeepFit-EXAFS**: Path readout for undamped single- and multiple-scattering chi up to k = 20 1/Angstrom. MLIP gives path mean-square relative displacements. Molecules use MACE-Polar-medium; periodic solids use MACE-MatPES. Each path is damped by exp(-2 k^2 sigma_p^2) before summation.
 
 ## Install
 
@@ -17,14 +17,6 @@ python -m pip install -e .
 ```
 
 Python 3.10 or newer. A GPU is optional. `torch` is pinned below 2.16 because `mace-torch` depends on `e3nn` 0.4.4, which calls `torch.jit.script`. The stitch example computes a MACE-Polar Hessian, which needs `graph_longrange`. The first Hessian run downloads the Polar checkpoint.
-
-On Linux, PyPI installs the CUDA build of `torch`. That build also runs on CPU, and `pip` pulls its CUDA libraries. For a CPU-only install:
-
-```bash
-python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -r requirements.txt
-python -m pip install -e .
-```
 
 ## Examples
 
@@ -60,7 +52,7 @@ Training HDF5 files are listed in `data/README.md`. They are too large for GitHu
 
 If you use DeepFit-V2, please cite the paper:
 
-> DeepFit-V2: A Foundation Model for K- and L-Edge X-ray Absorption Spectroscopy Fine-Tuned on Experimental Database
+TODO
 
 ## License
 
