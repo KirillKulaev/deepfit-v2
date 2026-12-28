@@ -10,7 +10,7 @@ DeepFit predicts XAFS spectra from atomic structure.
 ## Install
 
 ```bash
-git clone <this-repository>
+git clone https://github.com/KirillKulaev/deepfit-v2.git
 cd deepfit-v2
 python -m pip install -r requirements.txt
 python -m pip install -e .
