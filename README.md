@@ -1,3 +1,5 @@
+![Uploading agenda_overview.png…]()
+
 # Foundational Model of X-ray Absorption Spectroscopy
 
 DeepFit predicts XAFS spectra from atomic structure.
