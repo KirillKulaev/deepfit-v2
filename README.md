@@ -40,8 +40,6 @@ pred = predict_xanes("data/examples/fe_terpy/Fe_terpy_GS.xyz", element="Fe", edg
 print(pred["e"].shape, pred["mu_flat"].shape)
 ```
 
-Weights ship with the package under `model/weights/`.
-
 ## Data
 
 Training HDF5 files are listed in `data/README.md`. They are too large for GitHub and will be provided on Zenodo.
