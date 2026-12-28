@@ -18,11 +18,6 @@ python -m pip install -e .
 
 ## Examples
 
-```bash
-python -m pip install jupyter nbclient ipykernel
-jupyter notebook examples/
-```
-
 | Notebook | What it does |
 | --- | --- |
 | `examples/spectra_prediction.ipynb` | Calculate Fe(terpy) ground and high-spin geometries vs experimental Fe K-edge spectra |
