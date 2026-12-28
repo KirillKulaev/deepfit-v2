@@ -1,5 +1,7 @@
 # Foundational Model of X-ray Absorption Spectroscopy
 
+![Co-B632 ranking](examples/figure.png)
+
 DeepFit predicts XAFS spectra from atomic structure.
 
 - **DeepFit-XANES**: Neural networks for K, L1, L2 and L3 edges. Pretrained on simulated spectra and fine-tuned on experimental spectra.
